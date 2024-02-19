@@ -1,0 +1,5 @@
+- S'ha creat el compte de GitHub
+- S'ha creat el Personal Access Token i guardat a BAS
+- S'han obert issues
+- S'ha creat la GitHub Page
+- S'ha pujat el codi a BAS
